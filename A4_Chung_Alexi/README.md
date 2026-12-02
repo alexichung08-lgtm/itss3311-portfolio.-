@@ -2,8 +2,7 @@
 # A4 Student Grade Book Lookup
 
 # What it does: 
-# This program looks up students' names in their system and gives you their grade average and highest grades once their 
-# name is found. If they're not in the system, you get a choice whether or not you want to add them.
+# This program looks up students' names in their system and gives you their grade average and highest grades once their name is found. If they're not in the system, you get a choice whether or not you want to add them.
 
 # How to Run:
 # The program first has all the students' information already
