@@ -18,13 +18,11 @@
 # take the data from one place/engine and take it to another. Transforming
 # it to what fits that engine, then finally loading it. It is different
 # from an ELT pipeline because that one takes it raw without adapting the
-# data to the new engine. Finally, companies manage data inside a cloud
-# data warehouse by letting the software check it over for anything 
-# abnormal, instead of making people manually check it over. 
-#
+# data to the new engine. 
+
 # Honest Note:
 # I did use AI for this project because I was having trouble with the sequence
-# my code was being executed. I had all the correct code I needed, but I 
+# in which my code was being executed. I had all the correct code I needed, but I 
 # needed help formatting and organizing it in a  way that would make the code
 # execute the way I wanted it to.
 #----------------------------------------------------------
