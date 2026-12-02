@@ -9,7 +9,7 @@
 
 # How to Run:
 # The program first has all the students' information already
-# and when it asks the user to enter a student's name it will
+# and when it asks the user to enter a student's name, it will
 # search it and see if their name is in the system. If it is, it will
 # calculate the student's grade average and get the highest.
 # then give the user this student's information in a nicely 
@@ -24,6 +24,4 @@
 # which happens when the user chooses to add a new student's info.
 # Databases use this because it is easier than making a whole new code.
 # It also allows their systems to be updated and applies the same already 
-# built-in applications. It does matter whether a function changes the original data 
-# or works on a copy because it can prevent bugs/errors and make your
-# code too predictable to copy.
+# built-in applications. 
