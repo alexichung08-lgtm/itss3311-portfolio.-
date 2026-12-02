@@ -17,10 +17,9 @@
 #
 # Discussion Prompt:
 # What makes someone easy to work with is cooperation. If they continue
-# to give feedback, ideas, or feedback to eachother's thoughts. As long
+# to give feedback, ideas, or feedback on each other's thoughts, it makes it easier to
+# get work done since it lets the group move on. As long
 # as they have a motive and a reason to interact, it would make someone 
 # easy to work with. If they don't have that, it is like talking to a
 # brick wall and makes it so there can be nothing done with your teammate.
-# It is really easy to give a teammate feedback without making it personal
-# by respecting their views and explaining your reasoning, so you can both
-# come to the same conclusion. 
+
