@@ -10,13 +10,13 @@
 # How to Run:
 # With the dictionaries from A5, it then gives the situation of the
 # character/hero not loading and takes the user on a journey to fill
-# out a new character's information. And at the end, gives a neat list
+# out a new character's information. And at the end, it gives a neat list
 # of the character's information to make sure everything is right.
 #
 # Discussion Prompt: 
 # An ETL pipeline stands for "extract, transform, load"; what it does is
 # take the data from one place/engine and take it to another. Transforming
-# it to what fits that engine, then finally loads it. It is different
+# it to what fits that engine, then finally loading it. It is different
 # from an ELT pipeline because that one takes it raw without adapting the
 # data to the new engine. Finally, companies manage data inside a cloud
 # data warehouse by letting the software check it over for anything 
